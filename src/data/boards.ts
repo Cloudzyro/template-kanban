@@ -26,7 +26,7 @@ export type Board = {
 };
 
 export const workspace = {
-  name: "Harbor & Pine",
+  name: "Pellow Studio",
   tagline: "Design studio boards",
   // Used to work out "due soon" and "overdue" in the sample data. Set to null
   // to use the real date.
@@ -34,7 +34,7 @@ export const workspace = {
 };
 
 export const site = {
-  title: "Harbor & Pine Boards",
+  title: "Pellow Studio Boards",
   description:
     "Kanban boards for a small design studio: projects, columns, cards with checklists, labels, assignees and due dates.",
 };
@@ -77,7 +77,7 @@ const library: Card[] = [
     assignees: ["priya"],
     due: "2026-11-14",
     description: "Photograph every exterior and wayfinding sign. Note what's damaged, what's missing and what the staff say patrons ask about most.",
-    check: [["Main branch", true], ["Eastside", true], ["Mill Street", true], ["Harbor Point", true]],
+    check: [["Main branch", true], ["Eastside", true], ["Mill Street", true], ["Hotwells", true]],
   }),
   c("lib-2", "Wordmark: three directions for the first review", {
     labels: ["design"],
@@ -104,7 +104,7 @@ const library: Card[] = [
     assignees: ["ana"],
     due: "2026-12-04",
   }),
-  c("lib-6", "Color palette sign-off from the director", {
+  c("lib-6", "Colour palette sign-off from the director", {
     labels: ["client"],
     assignees: ["marcus"],
     due: "2026-11-17",
@@ -137,9 +137,9 @@ const toCards = (list: Card[]) => Object.fromEntries(list.map((card) => [card.id
 
 export const boards: Board[] = [
   {
-    id: "riverside-library",
-    name: "Riverside Library rebrand",
-    client: "Riverside Public Library",
+    id: "kingswood-libraries",
+    name: "Kingswood Libraries rebrand",
+    client: "Kingswood Libraries",
     summary: "New identity, library card and wayfinding for four branches.",
     columns: [
       { id: "todo", title: "To do", cardIds: ["lib-5", "lib-9", "lib-10"] },
@@ -153,7 +153,7 @@ export const boards: Board[] = [
     id: "ferment-co",
     name: "Ferment & Co. packaging",
     client: "Ferment & Co.",
-    summary: "Labels for six hot sauces and a gift box for the holiday run.",
+    summary: "Labels for six hot sauces and a gift box for the Christmas run.",
     columns: [
       { id: "todo", title: "To do", cardIds: ["fer-4", "fer-5"] },
       { id: "doing", title: "In progress", cardIds: ["fer-2", "fer-3"] },
@@ -171,13 +171,13 @@ export const boards: Board[] = [
       c("fer-3", "Back label copy and nutrition panels", { labels: ["copy"], assignees: ["june"], due: "2026-11-19" }),
       c("fer-4", "Gift box structure", { labels: ["design", "research"], assignees: ["theo"], due: "2026-12-01" }),
       c("fer-5", "Press check at the printer", { labels: ["client"], assignees: ["marcus"], due: "2026-12-08" }),
-      c("fer-6", "Brand color match on kraft stock", { labels: ["research"], assignees: ["priya"] }),
+      c("fer-6", "Brand colour match on kraft stock", { labels: ["research"], assignees: ["priya"] }),
     ]),
   },
   {
-    id: "northline-site",
-    name: "Northline Cycling website",
-    client: "Northline Cycling Club",
+    id: "mendip-wheelers-site",
+    name: "Mendip Wheelers website",
+    client: "Mendip Wheelers Cycling Club",
     summary: "A small site with the ride calendar, membership and a route library.",
     columns: [
       { id: "todo", title: "To do", cardIds: ["nor-3", "nor-4", "nor-5"] },

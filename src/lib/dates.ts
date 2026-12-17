@@ -21,7 +21,7 @@ export function dueState(due: string): DueState {
   return "later";
 }
 
-const fmt = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric" });
+const fmt = new Intl.DateTimeFormat("en-GB", { month: "short", day: "numeric" });
 export function shortDate(due: string): string {
   return fmt.format(new Date(`${due}T12:00:00`));
 }
@@ -35,5 +35,5 @@ export function dueText(due: string): string {
 }
 
 export function todayLabel(): string {
-  return new Intl.DateTimeFormat("en-US", { weekday: "long", month: "long", day: "numeric" }).format(today());
+  return new Intl.DateTimeFormat("en-GB", { weekday: "long", month: "long", day: "numeric" }).format(today());
 }

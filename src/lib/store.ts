@@ -4,7 +4,7 @@ import { boards as sampleBoards, type Board, type Card } from "../data/boards";
 // Boards live in the browser's localStorage, so changes survive a refresh.
 // Swap these functions for calls to your own API when you add a backend.
 
-const KEY = "kanban-boards-v1";
+const KEY = "kanban-boards-v2";
 type State = { boards: Board[] };
 
 const clone = <T,>(v: T): T => JSON.parse(JSON.stringify(v));

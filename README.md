@@ -1,4 +1,4 @@
-# Harbor & Pine Boards: kanban board template
+# Pellow Studio Boards: kanban board template
 
 A free kanban board template for small teams: projects, columns, drag and drop cards, and a card drawer with checklists, labels, people and due dates. Saved in the browser, static, no backend.
 

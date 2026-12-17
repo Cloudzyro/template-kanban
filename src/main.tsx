@@ -7,7 +7,7 @@ import { Board } from "./pages/Board";
 import { NotFound } from "./pages/NotFound";
 import { Projects } from "./pages/Projects";
 
-// A hash router keeps every address after a "#" (for example /#/board/riverside-library),
+// A hash router keeps every address after a "#" (for example /#/board/kingswood-libraries),
 // so the server only ever sends index.html. Deep links work on any static host.
 const router = createHashRouter([
   {
